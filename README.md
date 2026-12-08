@@ -6,6 +6,8 @@ This repository records the research in English. It starts with the published ev
 
 | Document | What it records |
 | --- | --- |
+| [State of the art and research direction](research/state-of-the-art.md) | Established solutions, practical opportunities, and the evidence required for a research contribution. |
+| [Evidence map](research/evidence-map.md) | Academic work, engineering reports, product behaviour, code and search limits. |
 | [Prior work and overlap](research/prior-work.md) | Comparisons with query revalidation, governed analytics and safe release techniques. |
 | [Development protocol](research/protocol.md) | Questions, controls, test cases, endpoints and the criteria for deciding whether the line of work is worth pursuing. |
 | [Development run 01](research/development-results.md) | Three metric families, paired results by deployment state, and commands to reproduce the experiment. |
