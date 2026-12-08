@@ -1,0 +1,7 @@
+metric_lab_native:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: metric_lab_native.duckdb
+      threads: 1

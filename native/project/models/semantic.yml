@@ -1,0 +1,36 @@
+version: 2
+models:
+  - name: metricflow_time_spine
+    time_spine:
+      standard_granularity_column: date_day
+    columns:
+      - name: date_day
+        granularity: day
+semantic_models:
+  - name: orders
+    model: ref('orders')
+    defaults:
+      agg_time_dimension: order_date
+    entities:
+      - name: order
+        type: primary
+        expr: order_id
+    dimensions:
+      - name: order_date
+        type: time
+        type_params:
+          time_granularity: day
+    measures:
+      - name: recognised_net_minor
+        agg: sum
+        expr: >-
+          gross_minor - CASE
+          WHEN refund_posting_day {{ 'BETWEEN 1 AND 30'
+          if env_var('METRIC_LAB_DEPLOYED_REVISION', 'v1') == 'v2' else 'IS NOT NULL' }}
+          THEN refund_minor ELSE 0 END
+metrics:
+  - name: cohort_net_revenue
+    label: Cohort net revenue
+    type: simple
+    type_params:
+      measure: recognised_net_minor

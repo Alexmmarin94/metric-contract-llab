@@ -1,0 +1,9 @@
+name: metric_lab_native
+version: '1.0'
+config-version: 2
+profile: metric_lab_native
+model-paths: [models]
+test-paths: [tests]
+models:
+  metric_lab_native:
+    +materialized: table
