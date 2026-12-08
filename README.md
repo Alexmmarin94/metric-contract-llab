@@ -8,5 +8,6 @@ This repository records the research in English. It starts with the published ev
 | --- | --- |
 | [Prior work and overlap](research/prior-work.md) | Comparisons with query revalidation, governed analytics and safe release techniques. |
 | [Development protocol](research/protocol.md) | Questions, controls, test cases, endpoints and the criteria for deciding whether the line of work is worth pursuing. |
+| [Development run 01](research/development-results.md) | Three metric families, paired results by deployment state, and commands to reproduce the experiment. |
 
 The project draws on Alejandro Marín Serrano's work validating analytics assistants against reference SQL and agreeing what experiments measure before interpreting an effect. The lab uses synthetic events and policies. In [Experiment Decision Intelligence](https://github.com/Alexmmarin94/experiment-decision-lab), the starting point is an estimated effect and a decision. Here the starting point is the definition and data that produced the estimate. [GitHub profile](https://github.com/Alexmmarin94)
