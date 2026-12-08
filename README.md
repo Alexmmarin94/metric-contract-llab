@@ -1,0 +1,12 @@
+# Metric Contract Lab
+
+What should an analytics assistant serve when a metric changes and the catalog, saved queries and result cache update at different times? The answer depends on which definition the question calls for, which data were available, and which artefact actually produced the number.
+
+This repository records the research in English. It starts with the published evidence, the experimental design and reproducible terminal runs. An interactive demo is a later milestone, conditional on what the research finds.
+
+| Document | What it records |
+| --- | --- |
+| [Prior work and overlap](research/prior-work.md) | Comparisons with query revalidation, governed analytics and safe release techniques. |
+| [Development protocol](research/protocol.md) | Questions, controls, test cases, endpoints and the criteria for deciding whether the line of work is worth pursuing. |
+
+The project draws on Alejandro Marín Serrano's work validating analytics assistants against reference SQL and agreeing what experiments measure before interpreting an effect. The lab uses synthetic events and policies. In [Experiment Decision Intelligence](https://github.com/Alexmmarin94/experiment-decision-lab), the starting point is an estimated effect and a decision. Here the starting point is the definition and data that produced the estimate. [GitHub profile](https://github.com/Alexmmarin94)
