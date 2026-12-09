@@ -1,11 +1,12 @@
 # Metric Contract Lab
 
-What should an analytics assistant serve when a metric changes and the catalog, saved queries and result cache update at different times? The answer depends on which definition the question calls for, which data were available, and which artefact actually produced the number.
+When an AI assistant answers a question from Snowflake, how do we check that it used the right metric, period and customers? This project studies where business context changes the answer and how to keep that context in follow-up questions. The earlier experiments on changes in metric definitions remain in the research record.
 
 This repository records the research in English. It starts with the published evidence, the experimental design and reproducible terminal runs. An interactive demo is a later milestone, conditional on what the research finds.
 
 | Document | What it records |
 | --- | --- |
+| [Asking AI about Snowflake](research/asking-ai-about-snowflake.md) | Current research direction, worked examples on public retail transactions, and a comparison with existing tools. |
 | [State of the art and research direction](research/state-of-the-art.md) | Established solutions, practical opportunities, and the evidence required for a research contribution. |
 | [Evidence map](research/evidence-map.md) | Academic work, engineering reports, product behaviour, code and search limits. |
 | [Prior work and overlap](research/prior-work.md) | Comparisons with query revalidation, governed analytics and safe release techniques. |
