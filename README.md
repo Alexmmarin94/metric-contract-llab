@@ -6,6 +6,7 @@ This repository records the research in English. It starts with the published ev
 
 | Document | What it records |
 | --- | --- |
+| [Review numbers in AI-written reports](research/reviewing-ai-written-reports.md) | Proposed use case, reproduced payroll revision, and comparison with existing review tools. |
 | [Can we use this AI answer to make a decision?](research/using-an-ai-answer-to-decide.md) | Two worked public cases, a check against prior work and a proposal to test what conclusions a warehouse answer supports. |
 | [Asking AI about Snowflake](research/asking-ai-about-snowflake.md) | Current research direction, worked examples on public retail transactions, and a comparison with existing tools. |
 | [State of the art and research direction](research/state-of-the-art.md) | Established solutions, practical opportunities, and the evidence required for a research contribution. |

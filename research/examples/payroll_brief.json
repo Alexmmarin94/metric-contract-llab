@@ -1,0 +1,62 @@
+{
+  "series": {
+    "id": "PAYEMS",
+    "unit": "payroll jobs",
+    "scale": 1000
+  },
+  "editions": {
+    "2025-07-03": {
+      "source": "https://www.bls.gov/news.release/archives/empsit_07032025.htm",
+      "levels": {
+        "2025-05": 159577,
+        "2025-06": 159724
+      }
+    },
+    "2025-08-01": {
+      "source": "https://www.bls.gov/news.release/archives/empsit_08012025.htm",
+      "levels": {
+        "2025-05": 159452,
+        "2025-06": 159466,
+        "2025-07": 159539
+      }
+    }
+  },
+  "claims": [
+    {
+      "id": "mixed_editions",
+      "sentence": "July added 73,000 jobs, which was 74,000 fewer than in June.",
+      "unit": "payroll jobs",
+      "reported": -74000,
+      "months": ["2025-07", "2025-06"],
+      "quoted_editions": ["2025-08-01", "2025-07-03"],
+      "required_edition": "2025-08-01"
+    },
+    {
+      "id": "same_edition",
+      "sentence": "The July estimate was 59,000 jobs higher than the revised June estimate.",
+      "unit": "payroll jobs",
+      "reported": 59000,
+      "months": ["2025-07", "2025-06"],
+      "quoted_editions": ["2025-08-01", "2025-08-01"],
+      "required_edition": "2025-08-01"
+    },
+    {
+      "id": "wrong_unit",
+      "sentence": "73,000 people found work in July.",
+      "unit": "people finding work",
+      "reported": 73000,
+      "months": ["2025-07"],
+      "quoted_editions": ["2025-08-01"],
+      "required_edition": "2025-08-01"
+    },
+    {
+      "id": "historical_quote",
+      "sentence": "In the July 3 release, the BLS initially estimated June's gain at 147,000 jobs.",
+      "unit": "payroll jobs",
+      "reported": 147000,
+      "months": ["2025-06"],
+      "quoted_editions": ["2025-07-03"],
+      "required_edition": "2025-07-03"
+    }
+  ]
+}
